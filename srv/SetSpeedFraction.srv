@@ -1,7 +1,5 @@
-# Set the speed slider on the teach pendant to the specified value.
-#
-# Value must be from [0; 1.0];
-
-float32 value
+float64 fraction
 ---
-bool success
+int32 result
+int32 code
+string message

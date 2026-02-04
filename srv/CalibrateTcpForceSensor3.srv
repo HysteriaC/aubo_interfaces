@@ -1,0 +1,8 @@
+string forces
+string poses
+float64 mass
+float64[] cog
+---
+string result
+int32 code
+string message
